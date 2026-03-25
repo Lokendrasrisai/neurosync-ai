@@ -1,0 +1,601 @@
+window_id,state,predicted_state,confidence,recommended_action
+0,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+1,Relaxed,Relaxed,0.9888888888888889,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+2,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+3,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+4,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+5,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+6,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+7,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+8,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+9,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+10,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+11,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+12,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+13,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+14,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+15,Relaxed,Relaxed,0.9916666666666667,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+16,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+17,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+18,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+19,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+20,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+21,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+22,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+23,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+24,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+25,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+26,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+27,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+28,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+29,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+30,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+31,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+32,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+33,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+34,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+35,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+36,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+37,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+38,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+39,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+40,Relaxed,Relaxed,0.9944444444444446,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+41,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+42,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+43,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+44,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+45,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+46,Relaxed,Relaxed,0.9977777777777779,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+47,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+48,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+49,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+50,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+51,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+52,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+53,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+54,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+55,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+56,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+57,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+58,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+59,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+60,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+61,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+62,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+63,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+64,Relaxed,Relaxed,0.9983333333333333,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+65,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+66,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+67,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+68,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+69,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+70,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+71,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+72,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+73,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+74,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+75,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+76,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+77,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+78,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+79,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+80,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+81,Relaxed,Relaxed,0.9916666666666667,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+82,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+83,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+84,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+85,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+86,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+87,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+88,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+89,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+90,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+91,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+92,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+93,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+94,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+95,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+96,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+97,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+98,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+99,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+100,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+101,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+102,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+103,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+104,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+105,Relaxed,Relaxed,0.9983333333333333,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+106,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+107,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+108,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+109,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+110,Relaxed,Relaxed,0.9966666666666667,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+111,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+112,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+113,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+114,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+115,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+116,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+117,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+118,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+119,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+120,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+121,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+122,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+123,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+124,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+125,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+126,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+127,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+128,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+129,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+130,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+131,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+132,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+133,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+134,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+135,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+136,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+137,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+138,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+139,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+140,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+141,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+142,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+143,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+144,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+145,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+146,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+147,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+148,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+149,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+150,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+151,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+152,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+153,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+154,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+155,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+156,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+157,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+158,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+159,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+160,Relaxed,Relaxed,0.9883333333333333,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+161,Relaxed,Relaxed,0.9983333333333333,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+162,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+163,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+164,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+165,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+166,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+167,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+168,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+169,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+170,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+171,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+172,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+173,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+174,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+175,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+176,Relaxed,Relaxed,0.9983333333333333,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+177,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+178,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+179,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+180,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+181,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+182,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+183,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+184,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+185,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+186,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+187,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+188,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+189,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+190,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+191,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+192,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+193,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+194,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+195,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+196,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+197,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+198,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+199,Relaxed,Relaxed,1.0,Recovery-friendly relaxed state detected — suitable for reflection or low-load tasks.
+200,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+201,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+202,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+203,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+204,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+205,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+206,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+207,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+208,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+209,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+210,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+211,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+212,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+213,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+214,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+215,Focused,Focused,0.9644444444444443,Focused state detected — maintain deep-work mode and minimize interruptions.
+216,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+217,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+218,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+219,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+220,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+221,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+222,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+223,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+224,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+225,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+226,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+227,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+228,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+229,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+230,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+231,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+232,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+233,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+234,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+235,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+236,Focused,Focused,0.9972222222222221,Focused state detected — maintain deep-work mode and minimize interruptions.
+237,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+238,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+239,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+240,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+241,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+242,Focused,Focused,0.9977777777777778,Focused state detected — maintain deep-work mode and minimize interruptions.
+243,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+244,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+245,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+246,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+247,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+248,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+249,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+250,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+251,Focused,Focused,0.9983333333333333,Focused state detected — maintain deep-work mode and minimize interruptions.
+252,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+253,Focused,Focused,0.9938888888888887,Focused state detected — maintain deep-work mode and minimize interruptions.
+254,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+255,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+256,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+257,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+258,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+259,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+260,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+261,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+262,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+263,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+264,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+265,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+266,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+267,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+268,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+269,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+270,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+271,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+272,Focused,Focused,0.9983333333333333,Focused state detected — maintain deep-work mode and minimize interruptions.
+273,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+274,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+275,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+276,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+277,Focused,Focused,0.9977777777777778,Focused state detected — maintain deep-work mode and minimize interruptions.
+278,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+279,Focused,Focused,0.9983333333333333,Focused state detected — maintain deep-work mode and minimize interruptions.
+280,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+281,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+282,Focused,Focused,0.9988888888888887,Focused state detected — maintain deep-work mode and minimize interruptions.
+283,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+284,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+285,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+286,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+287,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+288,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+289,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+290,Focused,Focused,0.9977777777777778,Focused state detected — maintain deep-work mode and minimize interruptions.
+291,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+292,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+293,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+294,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+295,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+296,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+297,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+298,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+299,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+300,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+301,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+302,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+303,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+304,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+305,Focused,Focused,0.9966666666666667,Focused state detected — maintain deep-work mode and minimize interruptions.
+306,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+307,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+308,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+309,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+310,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+311,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+312,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+313,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+314,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+315,Focused,Focused,0.9933333333333333,Focused state detected — maintain deep-work mode and minimize interruptions.
+316,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+317,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+318,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+319,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+320,Focused,Focused,0.9966666666666667,Focused state detected — maintain deep-work mode and minimize interruptions.
+321,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+322,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+323,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+324,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+325,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+326,Focused,Focused,0.9983333333333333,Focused state detected — maintain deep-work mode and minimize interruptions.
+327,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+328,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+329,Focused,Focused,0.9955555555555554,Focused state detected — maintain deep-work mode and minimize interruptions.
+330,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+331,Focused,Focused,0.9933333333333333,Focused state detected — maintain deep-work mode and minimize interruptions.
+332,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+333,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+334,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+335,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+336,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+337,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+338,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+339,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+340,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+341,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+342,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+343,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+344,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+345,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+346,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+347,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+348,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+349,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+350,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+351,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+352,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+353,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+354,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+355,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+356,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+357,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+358,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+359,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+360,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+361,Focused,Focused,0.995,Focused state detected — maintain deep-work mode and minimize interruptions.
+362,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+363,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+364,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+365,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+366,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+367,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+368,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+369,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+370,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+371,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+372,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+373,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+374,Focused,Focused,0.9966666666666667,Focused state detected — maintain deep-work mode and minimize interruptions.
+375,Focused,Focused,0.9988888888888887,Focused state detected — maintain deep-work mode and minimize interruptions.
+376,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+377,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+378,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+379,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+380,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+381,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+382,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+383,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+384,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+385,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+386,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+387,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+388,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+389,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+390,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+391,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+392,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+393,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+394,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+395,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+396,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+397,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+398,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+399,Focused,Focused,1.0,Focused state detected — maintain deep-work mode and minimize interruptions.
+400,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+401,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+402,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+403,Stressed,Stressed,0.9933333333333333,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+404,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+405,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+406,Stressed,Stressed,0.99,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+407,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+408,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+409,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+410,Stressed,Stressed,0.9966666666666667,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+411,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+412,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+413,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+414,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+415,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+416,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+417,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+418,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+419,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+420,Stressed,Stressed,0.9977777777777779,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+421,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+422,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+423,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+424,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+425,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+426,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+427,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+428,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+429,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+430,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+431,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+432,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+433,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+434,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+435,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+436,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+437,Stressed,Stressed,0.9916666666666667,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+438,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+439,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+440,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+441,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+442,Stressed,Stressed,0.9916666666666667,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+443,Stressed,Stressed,0.9927777777777779,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+444,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+445,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+446,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+447,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+448,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+449,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+450,Stressed,Stressed,0.995,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+451,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+452,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+453,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+454,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+455,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+456,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+457,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+458,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+459,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+460,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+461,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+462,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+463,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+464,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+465,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+466,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+467,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+468,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+469,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+470,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+471,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+472,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+473,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+474,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+475,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+476,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+477,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+478,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+479,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+480,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+481,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+482,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+483,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+484,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+485,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+486,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+487,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+488,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+489,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+490,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+491,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+492,Stressed,Stressed,0.9905555555555556,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+493,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+494,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+495,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+496,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+497,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+498,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+499,Stressed,Stressed,0.9977777777777779,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+500,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+501,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+502,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+503,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+504,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+505,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+506,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+507,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+508,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+509,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+510,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+511,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+512,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+513,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+514,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+515,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+516,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+517,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+518,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+519,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+520,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+521,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+522,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+523,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+524,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+525,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+526,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+527,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+528,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+529,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+530,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+531,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+532,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+533,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+534,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+535,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+536,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+537,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+538,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+539,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+540,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+541,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+542,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+543,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+544,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+545,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+546,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+547,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+548,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+549,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+550,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+551,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+552,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+553,Stressed,Stressed,0.9966666666666667,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+554,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+555,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+556,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+557,Stressed,Stressed,0.9272222222222223,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+558,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+559,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+560,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+561,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+562,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+563,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+564,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+565,Stressed,Stressed,0.9916666666666667,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+566,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+567,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+568,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+569,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+570,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+571,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+572,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+573,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+574,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+575,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+576,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+577,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+578,Stressed,Stressed,0.9933333333333333,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+579,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+580,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+581,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+582,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+583,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+584,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+585,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+586,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+587,Stressed,Stressed,0.9844444444444446,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+588,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+589,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+590,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+591,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+592,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+593,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+594,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+595,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+596,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+597,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+598,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."
+599,Stressed,Stressed,1.0,"High stress detected — recommend calming music, breathing exercise, and reduced cognitive load."

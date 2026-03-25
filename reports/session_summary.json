@@ -1,0 +1,10 @@
+{
+  "total_windows": 600,
+  "predicted_state_distribution": {
+    "Relaxed": 200,
+    "Focused": 200,
+    "Stressed": 200
+  },
+  "average_confidence": 0.9994675925925928,
+  "top_recommendation": "Recovery-friendly relaxed state detected \u2014 suitable for reflection or low-load tasks."
+}
